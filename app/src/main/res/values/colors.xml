@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary Colors -->
+    <color name="primary_blue">#4A90E2</color>
+    <color name="dark_blue">#1F3C88</color>
+    <color name="light_blue">#6FB1FC</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#4A90E2</color>
+    <color name="gradient_end">#1F3C88</color>
+
+    <!-- Purple Buttons -->
+    <color name="primary_purple">#6C63FF</color>
+    <color name="dark_purple">#4B3FD1</color>
+
+    <!-- Background -->
+    <color name="white">#FFFFFF</color>
+    <color name="light_gray">#F5F7FA</color>
+    <color name="gray">#9E9E9E</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+
+    <!-- Cards -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_shadow">#E0E0E0</color>
+
+    <!-- Buttons -->
+    <color name="button_blue">#4A90E2</color>
+    <color name="button_purple">#6C63FF</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#4CAF50</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="error_red">#F44336</color>
+    <color name="gradient_top">#8FB3F4</color>
+    <color name="gradient_middle">#6F9BEA</color>
+    <color name="gradient_bottom">#4A6FD3</color>
+
+</resources>
