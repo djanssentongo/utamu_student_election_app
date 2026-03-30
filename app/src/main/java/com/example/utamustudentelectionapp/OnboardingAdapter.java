@@ -22,13 +22,12 @@ public class OnboardingAdapter extends RecyclerView.Adapter<OnboardingAdapter.On
     @NonNull
     @Override
     public OnboardingViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        return new OnboardingViewHolder(
-                LayoutInflater.from(parent.getContext()).inflate(
-                        R.layout.onboarding_item_container,
-                        parent,
-                        false
-                )
+        View view = LayoutInflater.from(parent.getContext()).inflate(
+                R.layout.item_onboarding,
+                parent,
+                false
         );
+        return new OnboardingViewHolder(view);
     }
 
     @Override

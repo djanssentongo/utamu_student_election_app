@@ -16,7 +16,7 @@
         android:layout_height="140dp"
         android:src="@drawable/utamulogo"
         android:layout_marginBottom="20dp"
-        android:contentDescription="UTAMU Logo" />
+        android:contentDescription="@string/utamu_logo" />
 
     <TextView
         android:id="@+id/appTitle"
@@ -35,7 +35,7 @@
         android:layout_height="160dp"
         android:src="@drawable/onboarding_image"
         android:layout_marginBottom="25dp"
-        android:contentDescription="Voting Image" />
+        android:contentDescription="@string/voting_image" />
 
     <TextView
         android:id="@+id/loadingText"
