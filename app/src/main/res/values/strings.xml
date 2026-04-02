@@ -3,4 +3,6 @@
     <string name="utamu_logo">UTAMU Logo</string>
     <string name="voting_image">Voting Image</string>
     <string name="utamu_student_elections">UTAMU Student Elections</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="password">Password</string>
 </resources>

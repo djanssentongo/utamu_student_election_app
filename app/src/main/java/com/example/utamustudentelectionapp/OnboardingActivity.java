@@ -26,7 +26,7 @@ public class OnboardingActivity extends AppCompatActivity {
 
         btnSignup.setOnClickListener(v -> {
             // For now, go to MainActivity until Signup screen is created
-            startActivity(new Intent(OnboardingActivity.this, MainActivity.class));
+            startActivity(new Intent(OnboardingActivity.this, signup.class));
             finish();
         });
     }

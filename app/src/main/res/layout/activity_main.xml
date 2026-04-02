@@ -1,55 +1,126 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:id="@+id/main"
-    android:gravity="center"
-    android:padding="20dp"
-    android:background="@drawable/gradient"
+    android:background="@drawable/splash_gradient"
     tools:context=".MainActivity">
 
-    <ImageView
-        android:id="@+id/logoImage"
-        android:layout_width="140dp"
-        android:layout_height="140dp"
-        android:src="@drawable/utamulogo"
-        android:layout_marginBottom="20dp"
-        android:contentDescription="@string/utamu_logo" />
-
-    <TextView
-        android:id="@+id/appTitle"
+    <!-- Top logo section -->
+    <LinearLayout
+        android:id="@+id/topSection"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="120dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
 
-        android:text="UTAMU Student Elections"
-        android:textColor="@android:color/white"
-        android:textSize="26sp"
-        android:textStyle="bold"
-        android:layout_marginBottom="30dp" />
+        <ImageView
+            android:id="@+id/logoImage"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:src="@drawable/utamulogo"
+            android:contentDescription="@string/utamu_logo"
+            android:scaleType="fitCenter" />
 
-    <ImageView
-        android:id="@+id/voteImage"
-        android:layout_width="160dp"
-        android:layout_height="160dp"
-        android:src="@drawable/onboarding_image"
-        android:layout_marginBottom="25dp"
-        android:contentDescription="@string/voting_image" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="12dp">
 
+            <TextView
+                android:id="@+id/appTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="UTAMU"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:textSize="30sp"
+                android:letterSpacing="0.02" />
+
+            <TextView
+                android:id="@+id/appSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Student Elections"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Center image -->
+
+    <!-- Loading text -->
+
+    <FrameLayout
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:layout_marginTop="55dp"
+        android:layout_marginBottom="30dp"
+        app:layout_constraintTop_toBottomOf="@id/topSection"
+        app:layout_constraintBottom_toTopOf="@id/loadingText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Glow -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/image_grow"
+            android:alpha="0.9"/>
+
+        <!-- Image -->
+        <ImageView
+            android:id="@+id/voteImage"
+            android:layout_width="302dp"
+            android:layout_height="426dp"
+            android:layout_gravity="center"
+            android:contentDescription="@string/voting_image"
+            android:scaleType="fitCenter"
+            android:src="@drawable/onboarding_image" />
+
+    </FrameLayout>
     <TextView
         android:id="@+id/loadingText"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Loading election data..."
-        android:textColor="@android:color/white"
-        android:textSize="18sp"
+        android:textColor="#EAF0FF"
+        android:textSize="20sp"
         android:textStyle="bold"
-        android:layout_marginBottom="15dp" />
+        app:layout_constraintBottom_toTopOf="@id/progressBar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="18dp" />
 
+    <!-- ProgressBar -->
     <ProgressBar
         android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleSmall"
         android:layout_width="wrap_content"
-        android:layout_height="wrap_content" />
+        android:layout_height="wrap_content"
+        android:indeterminateTint="@android:color/white"
+        app:layout_constraintBottom_toTopOf="@id/bottomShape"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="55dp" />
 
-</LinearLayout>
+    <!-- Bottom soft shape -->
+    <View
+        android:id="@+id/bottomShape"
+        android:layout_width="0dp"
+        android:layout_height="170dp"
+        android:background="@drawable/bottom_overlay"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
